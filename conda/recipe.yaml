@@ -9,7 +9,7 @@
 #   curl -sL https://github.com/facontidavide/cloudini/archive/refs/tags/${version}.tar.gz | sha256sum
 
 context:
-  version: "1.5.0"
+  version: "1.6.0"
 
 package:
   name: cloudini
@@ -17,7 +17,7 @@ package:
 
 source:
   - url: https://github.com/facontidavide/cloudini/archive/refs/tags/${{ version }}.tar.gz
-    sha256: 0fb83aa71c665fc73fdaaf3eefb2f16282f554f3d326c626437467acb203f59b
+    sha256: 87b61b4f563b730fe868cc1c5c9a781cd32f4f87999616070b79b46426cbf949
   # mcap is a header-only dependency of the CLI and is not packaged for C++ on
   # conda-forge; fetch it here (network is available during the source stage but
   # NOT during the build script) and feed it in via -DMCAP_INCLUDE_DIR below.
